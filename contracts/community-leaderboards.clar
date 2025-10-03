@@ -126,4 +126,3 @@
   (map-get? user-achievements { user: user, achievement-id: achievement-id })
 )
 
-(initialize-achievements)
