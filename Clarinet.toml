@@ -1,0 +1,38 @@
+[project]
+name = 'Attendance-Based-Token-Rewards'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Attendance-Based-Token-Rewards]
+path = 'contracts/Attendance-Based-Token-Rewards.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.event-sponsorship]
+path = 'contracts/event-sponsorship.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.community-leaderboards]
+path = 'contracts/community-leaderboards.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.token-vault]
+path = 'contracts/token-vault.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
