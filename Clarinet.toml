@@ -24,6 +24,11 @@ epoch = 3.1
 path = 'contracts/token-vault.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.vault-recovery]
+path = 'contracts/vault-recovery.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
